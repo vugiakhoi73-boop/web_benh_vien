@@ -1,7 +1,7 @@
 <?php
 define('DB_HOST',    '192.168.174.172');
 define('DB_USER',    'root');
-define('DB_PASS',    '12345');
+define('DB_PASS',    'admin123');
 define('DB_NAME',    'db_web_benh_vien');
 define('DB_CHARSET', 'utf8mb4');
 
