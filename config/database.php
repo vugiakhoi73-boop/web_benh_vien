@@ -1,8 +1,8 @@
 <?php
-define('DB_HOST',    'sql100.infinityfree.com');
-define('DB_USER',    'if0_41362044');
-define('DB_PASS',    'jg1dWOjwliikL');
-define('DB_NAME',    'if0_41362044_db_yte');
+define('DB_HOST',    '192.168.174.172');
+define('DB_USER',    'root');
+define('DB_PASS',    '12345');
+define('DB_NAME',    'db_web_benh_vien');
 define('DB_CHARSET', 'utf8mb4');
 
 class DB {
